@@ -1,5 +1,5 @@
 .asset-page {
-  max-width: 980px;
+  max-width: 1180px;
   padding-block: 110px 48px;
   line-height: 1.75;
 }
@@ -13,7 +13,7 @@
 .asset-group h2 { margin-bottom: 8px; }
 .asset-world {
   display: grid;
-  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+  grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
   align-items: start;
   gap: 24px;
   padding: clamp(16px, 3vw, 28px);
