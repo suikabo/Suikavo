@@ -936,3 +936,21 @@ section[id] {
     width:100%;
   }
 }
+
+#graduation .event-grid {
+  width: 50%;
+  margin-inline: 0;
+  column-gap: 14px;
+}
+
+.graduation-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.graduation-card > .event-links {
+  justify-content: flex-start;
+  padding: 16px 20px;
+}
