@@ -312,36 +312,6 @@ img {
   gap:18px
 }
 
-.more-card {
-  min-height:100%;
-  display:grid;
-  place-items:center;
-  background:radial-gradient(circle at 50% 35%,#fff,#f5f6ff);
-  border-style:dashed
-}
-
-.more-inner {
-  text-align:center;
-  padding:70px 20px
-}
-
-.more-inner span {
-  font-size:34px;
-  color:#778aff
-}
-
-.more-inner h3 {
-  font:500 34px Georgia,serif;
-  letter-spacing:.1em;
-  color:#a0aad8
-}
-
-.more-inner p {
-  font-size:11px;
-  letter-spacing:.18em;
-  color:#9ba4c9
-}
-
 .works {
   padding-top:72px;
   border-top:1px solid var(--line);
@@ -585,10 +555,6 @@ footer>a {
 .event-info>a,
 .event-links {
   margin-top:4px
-}
-
-.more-card {
-  min-height:220px
 }
 
 .work-card {
