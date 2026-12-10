@@ -13,7 +13,7 @@
 .asset-group h2 { margin-bottom: 8px; }
 .asset-world {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
   align-items: start;
   gap: 24px;
   padding: clamp(16px, 3vw, 28px);
