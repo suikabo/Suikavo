@@ -904,9 +904,19 @@ section[id] {
 }
 
 #graduation .event-grid {
-  width: 50%;
-  margin-inline: 0;
+  /* 9:16の縦写真2枚と16:9の横写真を同じ高さで並べる */
+  grid-template-columns: 81fr 81fr 256fr;
   column-gap: 14px;
+}
+
+@media (max-width: 760px) {
+  #graduation .event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .graduation-wide {
+    grid-column: 1 / -1;
+  }
 }
 
 .graduation-card > img {
